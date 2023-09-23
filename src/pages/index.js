@@ -8,6 +8,7 @@ import Link from "next/link";
 import lightBulb from "../../public/images/svgs/miscellaneous_icons_1.svg";
 import profilePic from "../../public/images/profile/developer-pic-1.png";
 import TransitionEffect from "@/components/TransitionEffect";
+import ParticlesContainer from '../components/ParticlesContainer';
 
 
 export default function Home() {
@@ -47,6 +48,8 @@ export default function Home() {
               <p className="my-4 text-base font-medium md:text-sm sm:!text-xs">
                 Como um desenvolvedor backend em formação, me dedico a transformar ideias em aplicações inovadoras ao lado do servidor. Explore meus projetos e artigos mais recentes, mostrando minha experiência em Nest, GraphQL e TS.
               </p>
+              <ParticlesContainer />
+
               <div className="mt-2 flex items-center self-start lg:self-center">
                 <Link
                   // whileHover={{
