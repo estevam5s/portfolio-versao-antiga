@@ -8,7 +8,7 @@ const ParticlesContainer = () => {
     await loadFull(engine);
   }, []);
 
-  const particlesLoaded = useCallback(async () => {}, []);
+  const particlesLoaded = useCallback(async () => { }, []);
 
   return (
     <Particles
@@ -38,11 +38,11 @@ const ParticlesContainer = () => {
           },
           modes: {
             push: {
-              quantity: 90,
+              quantity: 50,
             },
             repulse: {
-              distance: 200,
-              duration: 0.4,
+              distance: 150,
+              duration: 1.5,
             },
           },
         },
@@ -52,7 +52,7 @@ const ParticlesContainer = () => {
           },
           links: {
             color: '#f5d393',
-            distance: 150,
+            distance: 120,
             enable: true,
             opacity: 0.5,
             width: 1,
@@ -67,24 +67,24 @@ const ParticlesContainer = () => {
               default: 'bounce',
             },
             random: false,
-            speed: 1,
+            speed: 3,
             straight: false,
           },
           number: {
             density: {
               enable: true,
-              area: 800,
+              area: 600,
             },
             value: 80,
           },
           opacity: {
-            value: 0.5,
+            value: 0.6,
           },
           shape: {
             type: 'circle',
           },
           size: {
-            value: { min: 1, max: 5 },
+            value: { min: 1, max: 4 },
           },
         },
         detectRetina: true,
