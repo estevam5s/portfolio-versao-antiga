@@ -15,7 +15,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Awesome Portfolio Built with Nextjs</title>
+        <title>Portfólio Profissional </title>
         <meta
           name="description"
           content="Explore CodeBucks's Next.js developer portfolio and 
@@ -45,7 +45,7 @@ export default function Home() {
                 className="!text-left !text-6xl xl:!text-5xl lg:!text-center lg:!text-6xl md:!text-5xl sm:!text-3xl"
               />
               <p className="my-4 text-base font-medium md:text-sm sm:!text-xs">
-                Como um desenvolvedor backend em formação, me dedico a transformar ideias em aplicações ao lado do servidor inovadoras. Explore meus projetos e artigos mais recentes, mostrando minha experiência em Nest, GraphQL e TS.
+                Como um desenvolvedor backend em formação, me dedico a transformar ideias em aplicações inovadoras ao lado do servidor. Explore meus projetos e artigos mais recentes, mostrando minha experiência em Nest, GraphQL e TS.
               </p>
               <div className="mt-2 flex items-center self-start lg:self-center">
                 <Link
@@ -65,7 +65,7 @@ export default function Home() {
                 </Link>
 
                 <Link
-                  href="mailto:estevamsouzalaureth@gmail.com"
+                  href="mailto:profissional.ti@estevam-souza.online"
                   className="ml-4 text-lg font-medium capitalize text-dark underline 
                   dark:text-light md:text-base"
                 >
