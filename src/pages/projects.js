@@ -166,8 +166,8 @@ export default function Projects() {
         <title>Modern Portfolio Built with Nextjs | Projects Page</title>
         <meta
           name="description"
-          content="Discover the latest webapp projects created by CodeBucks, a Next.js developer with 
-        expertise in React.js and full-stack development. Browse software engineering articles and tutorials for tips on creating your own portfolio."
+          content="Descubra os projetos backend mais recentes criados por Estevam, um desenvolvedor Nest.js com
+         experiência no backend. Procure artigos e tutoriais de engenharia de software para obter dicas sobre como criar seu próprio portfólio."
         />
       </Head>
 

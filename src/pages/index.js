@@ -19,9 +19,8 @@ export default function Home() {
         <title>Portfólio Profissional </title>
         <meta
           name="description"
-          content="Explore CodeBucks's Next.js developer portfolio and 
-        discover the latest webapp projects and software engineering articles. 
-        Showcase your skills as a full-stack developer and software engineer."
+          content="Explore o portfólio do desenvolvedor Nestjs da Estácio e 
+          descubra os mais recentes projetos no backend e artigos de engenharia de software."
         />
       </Head>
 
