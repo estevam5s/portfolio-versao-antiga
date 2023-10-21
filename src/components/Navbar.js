@@ -90,11 +90,12 @@ const Navbar = () => {
       <div className="w-full flex justify-between items-center lg:hidden"
       >
         <nav className="flex items-center justify-center">
-          <CustomLink className="mr-4" href="/" title="Home" />
-          <CustomLink className="mx-4" href="/about" title="About" />
-          <CustomLink className="mx-4" href="/projects" title="Projects" />
-          <CustomLink className="ml-4" href="/articles" title="Articles" />
-          <CustomLink className="ml-4" href="https://blogTecnology.com.br" title="Blog" />
+          <CustomLink className="mr-2" href="/" title="Home" />
+          <CustomLink className="mx-2" href="/about" title="About" />
+          <CustomLink className="mx-2" href="/projects" title="Projects" />
+          <CustomLink className="ml-2" href="/articles" title="Articles" />
+          <CustomLink className="ml-3" href="https://estevamwebsite.vercel.app/" title="Landing Page" />
+          <CustomLink className="ml-3" href="https://bloggertecnology.vercel.app" title="Blog" />
 
         </nav>
         <nav
