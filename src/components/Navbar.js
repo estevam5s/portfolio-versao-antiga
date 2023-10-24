@@ -162,6 +162,8 @@ const Navbar = () => {
               <CustomMobileLink toggle={handleClick} className="mx-4 lg:m-0 lg:my-2" href="/about" title="About" />
               <CustomMobileLink toggle={handleClick} className="mx-4 lg:m-0 lg:my-2" href="/projects" title="Projects" />
               <CustomMobileLink toggle={handleClick} className="ml-4 lg:m-0 lg:my-2" href="/articles" title="Articles" />
+              <CustomMobileLink toggle={handleClick} className="ml-4 lg:m-0 lg:my-2" href="https://estevamwebsite.vercel.app/" title="Landing Page" />
+              <CustomMobileLink toggle={handleClick} className="ml-4 lg:m-0 lg:my-2" href="https://bloggertecnology.vercel.app/" title="Blog" />
             </nav>
             <nav
               className="flex items-center justify-center  mt-2
@@ -170,7 +172,7 @@ const Navbar = () => {
               <motion.a
                 target={"_blank"}
                 className="w-6 m-1 mr-3 sm:mx-1"
-                href="#"
+                href="https://twitter.com/estevamSouza199"
                 whileHover={{ y: -2 }}
                 whileTap={{ scale: 0.9 }}
                 aria-label="Checkout my twitter profile"
@@ -180,7 +182,7 @@ const Navbar = () => {
               <motion.a
                 target={"_blank"}
                 className="w-6 m-1 mx-3 bg-light rounded-full dark:bg-dark sm:mx-1"
-                href="#"
+                href="https://github.com/estevam5s"
                 whileHover={{ y: -2 }}
                 whileTap={{ scale: 0.9 }}
                 aria-label="Checkout my github profile"
@@ -190,34 +192,13 @@ const Navbar = () => {
               <motion.a
                 target={"_blank"}
                 className="w-6 m-1 mx-3 sm:mx-1"
-                href="#"
+                href="https://www.linkedin.com/in/estevam-souza/"
                 whileHover={{ y: -2 }}
                 whileTap={{ scale: 0.9 }}
                 aria-label="Checkout my linkedin profile"
               >
                 <LinkedInIcon />
               </motion.a>
-              <motion.a
-                target={"_blank"}
-                className="w-6 m-1 mx-3 bg-light rounded-full sm:mx-1"
-                href="#"
-                whileHover={{ y: -2 }}
-                whileTap={{ scale: 0.9 }}
-                aria-label="Checkout my pinterest profile"
-              >
-                <PinterestIcon />
-              </motion.a>
-              <motion.a
-                target={"_blank"}
-                className="w-6 m-1 mx-3 sm:mx-1"
-                href="#"
-                whileHover={{ y: -2 }}
-                whileTap={{ scale: 0.9 }}
-                aria-label="Checkout my dribbble profile"
-              >
-                <DribbbleIcon />
-              </motion.a>
-
               <button
                 onClick={() => setMode(mode === "light" ? "dark" : "light")}
                 className={`w-6 h-6 ease m-1 ml-3 sm:mx-1 flex items-center justify-center rounded-full p-1  
